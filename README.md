@@ -20,6 +20,7 @@ This repository includes the datasets used for data cleaning, organization, anal
 - Learner Enrollment Data
 - Teaching Personnel Data
 - School Facilities Data
+- Final Cleaned Data
 
 ## Purpose of the Dataset
 
@@ -42,6 +43,7 @@ These datasets are provided for academic and research purposes as part of the st
 ```text
 GEELECDS_3A_Meanology_Dataset/
 │
+├── DepEd_Education_Cleaned.csv
 ├── README.md
 ├── School-Personnel-in-SY-2023-2024.zip
 ├── enrollment_2023-24.csv
