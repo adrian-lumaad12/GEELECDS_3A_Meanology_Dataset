@@ -18,9 +18,8 @@ The datasets were obtained from the Department of Education (DepEd) Machine-Read
 This repository includes the datasets used for data cleaning, organization, analysis, and interpretation of the research findings.
 
 - Learner Enrollment Data
-- Classroom Data
 - Teaching Personnel Data
-- School Facilities Data (if applicable)
+- School Facilities Data
 
 ## Purpose of the Dataset
 
