@@ -44,8 +44,7 @@ These datasets are provided for academic and research purposes as part of the st
 GEELECDS_3A_Meanology_Dataset/
 │
 ├── README.md
+├── School-Personnel-in-SY-2023-2024.zip
 ├── enrollment_2023-24.csv
-├── classrooms.csv
-├── teachers.csv
 └── facilities_2023-24.csv
 ```
